@@ -17,7 +17,7 @@ merged to master.
 
 ## System architecture
 The application follows the Model View Controller architecture with the Rails framework.
-![rails mvc picture](https://github.com/EngSwCIC/Athene/tree/master/public/project-doc/rails_mvc.png "Rails MVC")
+![rails mvc picture](https://github.com/EngSwCIC/Athene/blob/master/public/project-doc/rails_mvc.png?raw=true "Rails MVC")
 
 ## Business rules
 TODO
