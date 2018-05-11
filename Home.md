@@ -16,7 +16,8 @@ Branch master is the main branch on the project, all working features implemente
 merged to master.
 
 ## System architecture
-TODO
+The application follows the Model View Controller architecture with the Rails framework.
+![rails mvc picture](https://github.com/EngSwCIC/Athene/tree/master/public/project-doc/rails_mvc.png)
 
 ## Business rules
 TODO
