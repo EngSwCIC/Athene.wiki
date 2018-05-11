@@ -18,6 +18,9 @@ merged to master.
 ## System architecture
 TODO
 
+## Business rules
+TODO
+
 ## Documentation
 ### Ruby Style Guide
 - Use identation with 2 spaces (not tab).
