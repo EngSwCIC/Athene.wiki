@@ -30,4 +30,5 @@ TODO
 - Use ```CamelCase``` for classes and modules.
 - Use ```SCREAMING_SNAKE_CASE```for constants.
 - Methods that return boolean values should end with ```?```.
+- Methods that modify the ```self``` object or arguments must end with ```!```.
 - For more check [Ruby Style Guide](https://github.com/github/rubocop-github/blob/master/STYLEGUIDE.md).
