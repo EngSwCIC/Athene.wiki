@@ -13,7 +13,10 @@ TODO
 
 ## Branch policy
 Branch master is the main branch on the project, all working features implemented must be
-merged to master.
+merged to master. If adding new features to the project, create a new branch naming it
+after the feature theme you are planning to add. Branches should be named using
+```snake-case``` convention. Commits messages do not have a pattern to be followed,
+however keep up the common sense, do not write an essay.
 
 ## System architecture
 The application follows the Model View Controller architecture with the Rails framework.
@@ -26,7 +29,7 @@ TODO
 ### Ruby Style Guide
 - Use identation with 2 spaces (not tab).
 - Keep the lines with a readable length, try not no exceed 100 characters.
-- **NEVER** leave whitespace.
+- **NEVER** leave trailing whitespace.
 - End files with a newline.
 - Use spaces after operators, commas, colons, semicolons and around ```{ }```.
 - No spaces after ```!```, ```[``` and ```(``` or before ```)```and ```]```.
