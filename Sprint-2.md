@@ -16,6 +16,7 @@ vídeos para a plataforma, autenticação de usuário e streaming dos vídeos ho
 - Subir vídeos para a plataforma (João Sousa)
     - Criar CRUD para entidade vídeos.
 - Autenticação de usuário (Renan)
+    - Criar CRUD para entidade usuário.
     - Login
     - Logout
 - Streaming (Vitor e João Batista)
