@@ -7,7 +7,7 @@ TODO
 |       Name      |         Email        |                  Github                 |
 |-----------------|:--------------------:|:---------------------------------------:|
 | João Sousa      | jpssousa97@gmail.com | [jpssousa](https://github.com/jpssousa) |
-| Vitor Dellamora | email                | [github name](link to github profile)   |
+| Vitor Dellamora | vitormd96@gmail.com  | [VirusSSJ5](https://github.com/VirusSSJ5)   |
 | Renan Medeiros  | renangodoimedeiros@gmail.com | [RenanZX](https://github.com/RenanZX)   |
 | João Batista    | email                | [github name](link to github profile)   |
 
