@@ -10,6 +10,7 @@ TODO
 | Vitor Dellamora | vitormd96@gmail.com  | [VirusSSJ5](https://github.com/VirusSSJ5)   |
 | Renan Medeiros  | renangodoimedeiros@gmail.com | [RenanZX](https://github.com/RenanZX)   |
 | João Batista    | email                | [github name](link to github profile)   |
+| Vinícius Aguiar | viniciusaguiarmonteiro@hotmail.com | [viniciusaguiarmonteiro](https://github.com/viniciusaguiarmonteiro) | 
 
 ## Branch policy
 Branch master is the main branch on the project, all working features implemented must be
