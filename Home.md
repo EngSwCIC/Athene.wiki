@@ -1,7 +1,8 @@
-## Project overview
+## Athene
+Athene is a simple web application written in ruby on rails, which you can upload and see videos online, via streaming. The purpose of this application is to provide a light streaming platform with the least bureaucracy.
 
-### What is the project about?
-TODO
+### Contributing
+You should read [readme](https://github.com/EngSwCIC/Athene/blob/master/README.md) file in our git homepage first, and check our branch police and documentation sections in this page.
 
 ### Developer team
 |       Name      |         Email        |                  Github                 |
