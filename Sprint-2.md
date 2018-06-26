@@ -30,11 +30,7 @@ vídeos para a plataforma, autenticação de usuário e streaming dos vídeos ho
 |:---:|:---|:---:|:---:|
 | HD01 | Como um desenvolvedor, para implementar a funcionalidade de streaming de vídeos, desejo estudar como realizar a transmissão via aplicação rails. | 5 | Vitor e João Batista |
 ## Resultados
-TODO
-
-
-
-
+Os resultados da segunda sprint foram razoavelmente razoáveis: foram implementadas aproximadamente duas issues, às quais eram e foram consideravelmente difíceis de serem desenvolvidas, mas a equipe conseguiu desenvolver as histórias depois de muitas revisões de código e muita persistência apesar dos bugs que foram descobertos posteriormente. Embora tenha-se feito pouca coisa nesta sprint, foram geradas algumas estórias que não haviam sido pensadas na sprint anterior, assim como adições na documentação do github.
 
 
 
