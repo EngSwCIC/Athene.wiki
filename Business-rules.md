@@ -231,3 +231,164 @@
 </tr>
 </tbody>
 </table>
+
+<br>
+
+
+<table style="width: 100%;">
+<tbody>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Identificador</strong></td>
+<td style="background-color: #ffffff;" colspan="3" width="434">RN0007</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Nome</strong></td>
+<td style="background-color: #ffffff;" colspan="3" width="434"> Likes e Deslikes</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Módulo</strong></td>
+<td style="background-color: #ffffff;" colspan="3" width="434"> N/A </td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Sprint de criação</strong></td>
+<td style="background-color: #ffffff;" width="89"><a href="https://github.com/EngSwCIC/Athene/wiki/Sprint-3#planejamento" target="_blank"> Sprint 3</a></td>
+<td style="background-color: #f2f2f2;" width="81"><strong>Autor</strong></td>
+<td style="background-color: #ffffff;" width="264"> Vinícius Aguiar</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Sprint da última alteração</strong></td>
+<td style="background-color: #ffffff;" width="89"> <a href="https://github.com/EngSwCIC/Athene/wiki/Sprint-3#planejamento">Sprint 3</a></td>
+<td style="background-color: #f2f2f2;" width="81"><strong>Autor</strong></td>
+<td style="background-color: #ffffff;" width="264"> Vinícius Aguiar</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Versão</strong></td>
+<td style="background-color: #ffffff;" width="89">BETA</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Descrição</strong></td>
+<td style="background-color: #ffffff;" colspan="3" width="434">
+<p>A página do vídeo deve contemplar um botão de like, para caso o usuário goste do vídeo e um botão de deslike caso contrário.</p></td>
+</tr>
+</tbody>
+</table>
+
+<br>
+
+<table style="width: 100%;">
+<tbody>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Identificador</strong></td>
+<td style="background-color: #ffffff;" colspan="3" width="434">RN0008</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Nome</strong></td>
+<td style="background-color: #ffffff;" colspan="3" width="434"> Postagem de Comentários</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Módulo</strong></td>
+<td style="background-color: #ffffff;" colspan="3" width="434"> Comentários </td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Sprint de criação</strong></td>
+<td style="background-color: #ffffff;" width="89"><a href="https://github.com/EngSwCIC/Athene/wiki/Sprint-3#planejamento" target="_blank"> Sprint 3</a></td>
+<td style="background-color: #f2f2f2;" width="81"><strong>Autor</strong></td>
+<td style="background-color: #ffffff;" width="264"> Renan Medeiros</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Sprint da última alteração</strong></td>
+<td style="background-color: #ffffff;" width="89"> <a href="https://github.com/EngSwCIC/Athene/wiki/Sprint-3#planejamento">Sprint 3</a></td>
+<td style="background-color: #f2f2f2;" width="81"><strong>Autor</strong></td>
+<td style="background-color: #ffffff;" width="264"> Renan Medeiros</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Versão</strong></td>
+<td style="background-color: #ffffff;" width="89">BETA</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Descrição</strong></td>
+<td style="background-color: #ffffff;" colspan="3" width="434">
+<p>A página do vídeo deve contemplar um campo para publicação de comentários, onde o usuário logado e autenticado, possa postar um comentário em um vídeo na aplicação.</p></td>
+</tr>
+</tbody>
+</table>
+
+<br>
+
+<table style="width: 100%;">
+<tbody>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Identificador</strong></td>
+<td style="background-color: #ffffff;" colspan="3" width="434">RN0009</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Nome</strong></td>
+<td style="background-color: #ffffff;" colspan="3" width="434"> Resposta de Comentários</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Módulo</strong></td>
+<td style="background-color: #ffffff;" colspan="3" width="434"> Comentários </td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Sprint de criação</strong></td>
+<td style="background-color: #ffffff;" width="89"><a href="https://github.com/EngSwCIC/Athene/wiki/Sprint-3#planejamento" target="_blank"> Sprint 3</a></td>
+<td style="background-color: #f2f2f2;" width="81"><strong>Autor</strong></td>
+<td style="background-color: #ffffff;" width="264"> Renan Medeiros</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Sprint da última alteração</strong></td>
+<td style="background-color: #ffffff;" width="89"> <a href="https://github.com/EngSwCIC/Athene/wiki/Sprint-3#planejamento">Sprint 3</a></td>
+<td style="background-color: #f2f2f2;" width="81"><strong>Autor(es)</strong></td>
+<td style="background-color: #ffffff;" width="264"> Renan Medeiros e João Sousa</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Versão</strong></td>
+<td style="background-color: #ffffff;" width="89">BETA</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Descrição</strong></td>
+<td style="background-color: #ffffff;" colspan="3" width="434">
+<p>A página de vídeo, onde são postados comentários deve possuir um botão para cada comentário em que caso seja selecionado, exibirá um campo de preenchimento para a postagem da resposta do mesmo dado que o usuário esteja logado e seja autenticado, caso contrário deve retornar um feedback ao usuário para que o mesmo entre na sua conta da aplicação.</p></td>
+</tr>
+</tbody>
+</table>
+
+<br>
+
+<table style="width: 100%;">
+<tbody>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Identificador</strong></td>
+<td style="background-color: #ffffff;" colspan="3" width="434">RN0010</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Nome</strong></td>
+<td style="background-color: #ffffff;" colspan="3" width="434"> Exclusão de Comentários</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Módulo</strong></td>
+<td style="background-color: #ffffff;" colspan="3" width="434"> Comentários </td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Sprint de criação</strong></td>
+<td style="background-color: #ffffff;" width="89"><a href="https://github.com/EngSwCIC/Athene/wiki/Sprint-3#planejamento" target="_blank"> Sprint 3</a></td>
+<td style="background-color: #f2f2f2;" width="81"><strong>Autor</strong></td>
+<td style="background-color: #ffffff;" width="264"> Renan Medeiros</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Sprint da última alteração</strong></td>
+<td style="background-color: #ffffff;" width="89"> <a href="https://github.com/EngSwCIC/Athene/wiki/Sprint-3#planejamento">Sprint 3</a></td>
+<td style="background-color: #f2f2f2;" width="81"><strong>Autor(es)</strong></td>
+<td style="background-color: #ffffff;" width="264"> Renan Medeiros e João Sousa</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Versão</strong></td>
+<td style="background-color: #ffffff;" width="89">BETA</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Descrição</strong></td>
+<td style="background-color: #ffffff;" colspan="3" width="434">
+<p>A página de vídeo, onde são postados comentários deve possuir um botão para cada comentário de um usuário logado e autenticado em que caso seja selecionado, excluirá o comentário do mesmo dado que o usuário tenha postado este comentário, caso contrário o botão não deve ser mostrado independentemente do usuário estar logado e autenticado ou não.</p></td>
+</tr>
+</tbody>
+</table>
