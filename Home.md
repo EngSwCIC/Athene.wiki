@@ -10,7 +10,7 @@ You should read [readme](https://github.com/EngSwCIC/Athene/blob/master/README.m
 | João Sousa      | jpssousa97@gmail.com | [jpssousa](https://github.com/jpssousa) |
 | Vitor Dellamora | vitormd96@gmail.com  | [VirusSSJ5](https://github.com/VirusSSJ5)   |
 | Renan Medeiros  | renangodoimedeiros@gmail.com | [RenanZX](https://github.com/RenanZX)   |
-| João Batista    | email                | [github name](link to github profile)   |
+| João Batista    | email                | [jpbrc](https://github.com/jpbrc) |
 | Vinícius Aguiar | viniciusaguiarmonteiro@hotmail.com | [viniciusaguiarmonteiro](https://github.com/viniciusaguiarmonteiro) | 
 
 ## Branch policy
