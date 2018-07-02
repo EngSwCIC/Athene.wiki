@@ -24,6 +24,10 @@ however keep up the common sense, do not write an essay.
 The application follows the Model View Controller architecture with the Rails framework.
 ![rails mvc picture](https://github.com/EngSwCIC/Athene/blob/master/public/project-doc/rails_mvc.png?raw=true "Rails MVC")
 
+## Use cases
+The application works by the use cases shown below:
+![athene use cases uml](https://github.com/EngSwCIC/Athene/blob/master/public/project-doc/athene_uml.jpg?raw=true)
+
 ## Documentation
 ### Ruby Style Guide
 - Use identation with 2 spaces (not tab).
