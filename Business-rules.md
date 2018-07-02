@@ -392,3 +392,43 @@
 </tr>
 </tbody>
 </table>
+
+<br>
+
+<table style="width: 100%;">
+<tbody>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Identificador</strong></td>
+<td style="background-color: #ffffff;" colspan="3" width="434">RN0011</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Nome</strong></td>
+<td style="background-color: #ffffff;" colspan="3" width="434"> Vídeos recomendados</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Módulo</strong></td>
+<td style="background-color: #ffffff;" colspan="3" width="434"> N/A </td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Sprint de criação</strong></td>
+<td style="background-color: #ffffff;" width="89"><a href="https://github.com/EngSwCIC/Athene/wiki/Sprint-4#planejamento" target="_blank"> Sprint 4</a></td>
+<td style="background-color: #f2f2f2;" width="81"><strong>Autor</strong></td>
+<td style="background-color: #ffffff;" width="264"> Renan Medeiros e João Sousa</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Sprint da última alteração</strong></td>
+<td style="background-color: #ffffff;" width="89"> <a href="https://github.com/EngSwCIC/Athene/wiki/Sprint-4#planejamento">Sprint 4</a></td>
+<td style="background-color: #f2f2f2;" width="81"><strong>Autor(es)</strong></td>
+<td style="background-color: #ffffff;" width="264"> Renan Medeiros e João Sousa</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Versão</strong></td>
+<td style="background-color: #ffffff;" width="89">BETA</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Descrição</strong></td>
+<td style="background-color: #ffffff;" colspan="3" width="434">
+<p> Vídeos com temas parecidos aos que foram visualizados previamente pelo usuário serão sugeridos na aba de vídeos recomendados.</p></td>
+</tr>
+</tbody>
+</table>
