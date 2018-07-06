@@ -6,7 +6,7 @@
 </tr>
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Nome</strong></td>
-<td style="background-color: #ffffff;" colspan="3" width="434"> Cadastro de Usuários</td>
+<td style="background-color: #ffffff;" colspan="3" width="434">Criar Conta</td>
 </tr>
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Módulo</strong></td>
@@ -31,7 +31,7 @@
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Descrição</strong></td>
 <td style="background-color: #ffffff;" colspan="3" width="434">
-<p>Para a autenticação de cadastro, a plataforma deve solicitar um nick, um email e uma senha, de tal forma que o nick não exista na base de dados da aplicação, sendo assim o usuário deve digitar um email e a plataforma deve autentica-lo caso o email seja válido ou inválido, e por fim a plataforma deve retornar um feedback caso o registro tenha sido bem sucedido. </p></td>
+<p>Para a autenticação de cadastro, a plataforma deve solicitar um nick, um email e uma senha, de tal forma que o nick não exista na base de dados da aplicação. A senha precisa conter, no mínimo, 8 (oito) caracteres. O email deverá ser validado quanto ao formato. Por fim a plataforma deve retornar um feedback com o resultado do cadastro (sucesso ou erro). </p></td>
 </tr>
 </tbody>
 </table>
@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Nome</strong></td>
-<td style="background-color: #ffffff;" colspan="3" width="434"> Login de Usuários</td>
+<td style="background-color: #ffffff;" colspan="3" width="434">Autenticar Usuário</td>
 </tr>
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Módulo</strong></td>
