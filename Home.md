@@ -26,7 +26,7 @@ The application follows the Model View Controller architecture with the Rails fr
 
 ## Use cases
 The application works by the use cases shown below:
-![athene use cases uml](https://github.com/EngSwCIC/Athene/blob/master/public/project-doc/athene_uml.jpg?raw=true)
+![athene use cases uml](https://github.com/EngSwCIC/Athene/blob/master/public/project-doc/athene_uml2.jpg?raw=true)
 
 ## Documentation
 ### Ruby Style Guide
