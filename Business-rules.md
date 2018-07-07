@@ -1,6 +1,6 @@
 <table style="width: 100%;">
 <tbody>
-<tr>
+<tr>e
 <td style="background-color: #f2f2f2;" width="136"><strong>Identificador</strong></td>
 <td style="background-color: #ffffff;" colspan="3" width="434">RN0000</td>
 </tr>
@@ -159,7 +159,7 @@
 </tr>
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Nome</strong></td>
-<td style="background-color: #ffffff;" colspan="3" width="434"> Exclusão de Vídeos</td>
+<td style="background-color: #ffffff;" colspan="3" width="434"> Excluir Vídeos</td>
 </tr>
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Módulo</strong></td>
@@ -198,7 +198,7 @@
 </tr>
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Nome</strong></td>
-<td style="background-color: #ffffff;" colspan="3" width="434"> Edição de Videos</td>
+<td style="background-color: #ffffff;" colspan="3" width="434"> Editar Videos</td>
 </tr>
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Módulo</strong></td>
@@ -400,7 +400,7 @@
 </tr>
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Nome</strong></td>
-<td style="background-color: #ffffff;" colspan="3" width="434"> Exclusão de Comentários</td>
+<td style="background-color: #ffffff;" colspan="3" width="434"> Excluir Comentários</td>
 </tr>
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Módulo</strong></td>
