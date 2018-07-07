@@ -2,6 +2,43 @@
 <tbody>
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Identificador</strong></td>
+<td style="background-color: #ffffff;" colspan="3" width="434">RN0000</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Nome</strong></td>
+<td style="background-color: #ffffff;" colspan="3" width="434">Exibir vídeos recentes</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Módulo</strong></td>
+<td style="background-color: #ffffff;" colspan="3" width="434">N/A</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Sprint de criação</strong></td>
+<td style="background-color: #ffffff;" width="89"><a href="https://github.com/EngSwCIC/Athene/wiki/Sprint-3#planejamento" target="_blank"> Sprint 3</a></td>
+<td style="background-color: #f2f2f2;" width="81"><strong>Autor</strong></td>
+<td style="background-color: #ffffff;" width="264"> Vitor Dellamora</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Sprint da última alteração</strong></td>
+<td style="background-color: #ffffff;" width="89"> <a href="https://github.com/EngSwCIC/Athene/wiki/Sprint-3#planejamento">Sprint 3</a></td>
+<td style="background-color: #f2f2f2;" width="81"><strong>Autor</strong></td>
+<td style="background-color: #ffffff;" width="264"> Vitor Dellamora</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Versão</strong></td>
+<td style="background-color: #ffffff;" width="89">BETA</td>
+</tr>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Descrição</strong></td>
+<td style="background-color: #ffffff;" colspan="3" width="434">
+<p>Ao carregar a página inicial do site, o sistema deve mostrar ao usuário uma lista com todos os vídeos enviados ao banco de dados em ordem decrescente de data e hora de envio ou a mensagem "Nenhum vídeo encontrado" caso não hajam vídeos na plataforma. </p></td>
+</tr>
+</tbody>
+</table>
+<table style="width: 100%;">
+<tbody>
+<tr>
+<td style="background-color: #f2f2f2;" width="136"><strong>Identificador</strong></td>
 <td style="background-color: #ffffff;" colspan="3" width="434">RN0001</td>
 </tr>
 <tr>
@@ -82,7 +119,7 @@
 </tr>
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Nome</strong></td>
-<td style="background-color: #ffffff;" colspan="3" width="434"> Upload de Vídeos</td>
+<td style="background-color: #ffffff;" colspan="3" width="434">Fazer upload</td>
 </tr>
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Módulo</strong></td>
@@ -107,7 +144,7 @@
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Descrição</strong></td>
 <td style="background-color: #ffffff;" colspan="3" width="434">
-<p>Para o envio de vídeos à plataforma, o usuário pode estar cadastrado ou não, a plataforma deve solicitar o título e a descrição do vídeo, sendo o título um campo obrigatório a ser preenchido, o usuário seleciona o vídeo e ao clicar em enviar a plataforma deve retornar um feedback para o usuário caso o upload tenha sido efetuado ou não, caso o upload não tenha sido bem sucedido, o usuário receberá um feedback do erro esperado da plataforma.</p></td>
+<p>Para o envio de vídeos à plataforma, o usuário pode estar cadastrado ou não, a plataforma deve solicitar o título e a descrição do vídeo, sendo o título um campo obrigatório. O usuário seleciona o vídeo, e ao clicar em enviar, a plataforma deve retornar um feedback para o usuário caso o upload tenha sido efetuado ou não.</p></td>
 </tr>
 </tbody>
 </table>
@@ -147,7 +184,7 @@
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Descrição</strong></td>
 <td style="background-color: #ffffff;" colspan="3" width="434">
-<p>Para a exclusão de vídeos da plataforma, o usuário deve estar cadastrado e logado na aplicação, a plataforma irá indicar um botão de exclusão para cada vídeo respectivamente,para que o usuário possa caso deseje, deletar um vídeo e assim o usuário logado e autenticado deve receber um feedback de a exclusão do vídeo foi bem sucedida.</p></td>
+<p>Para a exclusão de vídeos da plataforma, o usuário deve estar cadastrado e logado na aplicação, a plataforma irá indicar um botão de exclusão para cada vídeo respectivamente,para que o usuário possa caso deseje, deletar um vídeo e assim o usuário logado e autenticado deve receber um feedback se a exclusão do vídeo foi bem sucedida ou não.</p></td>
 </tr>
 </tbody>
 </table>
@@ -186,7 +223,7 @@
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Descrição</strong></td>
 <td style="background-color: #ffffff;" colspan="3" width="434">
-<p>Para a edição de vídeos da plataforma, o usuário deve estar cadastrado e logado na aplicação, a plataforma irá indicar um botão de edição para cada vídeo respectivamente,para que o usuário possa caso deseje, editar um vídeo e assim ao clicar no botão, a página exibirá campos com o título e descrição do vídeo, aos quais o usuário poderá editar,ao término da edição ao clicar no botão de edição, o usuário deverá receber um feedback de que a edição do vídeo foi bem sucedida.</p></td>
+<p>Para a edição de vídeos da plataforma, o usuário deve estar cadastrado e logado na aplicação, a plataforma irá indicar um botão de edição para cada vídeo respectivamente, para que o usuário possa editar um vídeo e assim, ao clicar no botão, a página exibirá campos com o título e descrição do vídeo, aos quais o usuário poderá editar. Ao término da edição, ao clicar no botão de edição, o usuário deverá receber um feedback se a edição do vídeo foi bem sucedida ou não.</p></td>
 </tr>
 </tbody>
 </table>
@@ -202,7 +239,7 @@
 </tr>
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Nome</strong></td>
-<td style="background-color: #ffffff;" colspan="3" width="434"> Busca de Vídeos</td>
+<td style="background-color: #ffffff;" colspan="3" width="434"> Buscar Vídeos</td>
 </tr>
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Módulo</strong></td>
@@ -227,7 +264,7 @@
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Descrição</strong></td>
 <td style="background-color: #ffffff;" colspan="3" width="434">
-<p>A busca deve contemplar um campo a ser preenchido, onde o usuário irá digitar um título de um vídeo e a plataforma irá retornar uma lista de vídeos na página da aplicação, a qual contemplará os vídeos relacionados ao título que foi buscado.</p></td>
+<p>A busca deve contemplar um campo a ser preenchido, onde o usuário irá digitar um título de um vídeo e a plataforma irá retornar uma lista de vídeos na página da aplicação, a qual mostrará os vídeos relacionados ao título que foi buscado ou a mensagem "Nenhum vídeo encontrado" caso não haja algum. Se o campo de busca não estiver preenchido, clicar no botão de busca retornará o usuário à página inicial.</p></td>
 </tr>
 </tbody>
 </table>
@@ -268,7 +305,7 @@
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Descrição</strong></td>
 <td style="background-color: #ffffff;" colspan="3" width="434">
-<p>A página do vídeo deve contemplar um botão de like, para caso o usuário goste do vídeo e um botão de deslike caso contrário.</p></td>
+<p>A página do vídeo deve contemplar um botão de like, para caso o usuário gostar do vídeo e um botão de deslike caso contrário.</p></td>
 </tr>
 </tbody>
 </table>
@@ -283,7 +320,7 @@
 </tr>
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Nome</strong></td>
-<td style="background-color: #ffffff;" colspan="3" width="434"> Postagem de Comentários</td>
+<td style="background-color: #ffffff;" colspan="3" width="434"> Incluir Comentários</td>
 </tr>
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Módulo</strong></td>
@@ -323,7 +360,7 @@
 </tr>
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Nome</strong></td>
-<td style="background-color: #ffffff;" colspan="3" width="434"> Resposta de Comentários</td>
+<td style="background-color: #ffffff;" colspan="3" width="434"> Responder Comentários</td>
 </tr>
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Módulo</strong></td>
@@ -348,7 +385,7 @@
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Descrição</strong></td>
 <td style="background-color: #ffffff;" colspan="3" width="434">
-<p>A página de vídeo, onde são postados comentários deve possuir um botão para cada comentário em que caso seja selecionado, exibirá um campo de preenchimento para a postagem da resposta do mesmo dado que o usuário esteja logado e seja autenticado, caso contrário deve retornar um feedback ao usuário para que o mesmo entre na sua conta da aplicação.</p></td>
+<p>A página de vídeo onde são postados comentários deve possuir um botão para cada comentário em que, caso seja selecionado, exibirá um campo de preenchimento para a postagem da resposta do mesmo, dado que o usuário esteja logado e seja autenticado. Caso contrário, deve retornar um feedback ao usuário para que o mesmo entre em sua conta.</p></td>
 </tr>
 </tbody>
 </table>
@@ -388,7 +425,7 @@
 <tr>
 <td style="background-color: #f2f2f2;" width="136"><strong>Descrição</strong></td>
 <td style="background-color: #ffffff;" colspan="3" width="434">
-<p>A página de vídeo, onde são postados comentários deve possuir um botão para cada comentário de um usuário logado e autenticado em que caso seja selecionado, excluirá o comentário do mesmo dado que o usuário tenha postado este comentário, caso contrário o botão não deve ser mostrado independentemente do usuário estar logado e autenticado ou não.</p></td>
+<p>A página de vídeo onde são postados comentários deve possuir um botão para cada comentário de um usuário logado e autenticado em que, caso seja selecionado, excluirá o comentário do mesmo, dado que o usuário tenha postado este comentário. Caso contrário, o botão não deve ser mostrado, independentemente do usuário estar logado e autenticado ou não.</p></td>
 </tr>
 </tbody>
 </table>
